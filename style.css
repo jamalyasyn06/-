@@ -1,0 +1,136 @@
+*{
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background: url(WhatsApp\ Image\ 2025-11-30\ at\ 21.11.43_d4586d34.jpg) center/cover  fixed;
+ 
+}
+main{
+ max-width: 900px;
+ margin: auto;
+}
+
+h1{
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  border-bottom: 1px dashed ;
+  padding: 10px 0px;
+  color: firebrick;
+  margin-bottom: 13px;
+  
+}
+h3{
+  margin: 10px;
+  font-weight: 600;
+  
+}
+p{
+  margin: 5px;
+}
+span{
+  margin: 5px;
+  color: green;
+  font-weight: 500;
+}
+.dalil {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bismi{
+  font-size: 10px;
+  color: black;
+}
+.sora{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 400;
+
+}
+table ,th{
+  border: 1px solid;
+}
+ol li{
+  margin: 5px 15px;
+}
+.jadawil{
+  margin-top: 1rem;
+ display: flex;
+ flex-wrap: wrap;
+
+}
+.jadawil div{
+  margin: 0 8px;
+}
+.mofsidat h3,
+.jadawil h3{
+  text-align: center;
+  font-size: 20px;
+  color: cadetblue;
+}
+.right,
+.anwa3 td{
+  border-left: 1px solid;
+ 
+}
+.lift,.anwa3 td{
+   border-right: 1px solid;
+   padding-right: 6px;
+   
+
+}
+.lift p,
+.right p{
+ font-weight: 600;
+
+}
+.mokrahat {
+  line-height: 1.6; 
+}
+.mokrahat h3,
+.anwa3 h3{
+  text-align: center;
+  font-size: 20px;
+  color: cadetblue;
+  
+}
+.mokrahat p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: 600;
+  color: rgb(92, 61, 15);
+}
+.mokrahat span{
+  color: rgb(37, 18, 18);
+  font-weight: 500;
+  font-style:oblique;
+  font-size:18px;
+  margin: 0 6px;
+}
+.anwa3{
+  max-width: 600px;
+  margin: 5px auto 15px;
+}
+footer{
+  background-color: rgb(78, 78, 247);
+  text-align: center;
+  z-index: -5;
+  padding: 10px 0;
+}
+.contact{
+  display: flex;
+  direction: ltr;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.contact a i{
+    padding:    10px;
+    border-radius: 50%;
+    font-size: 30px;
+}
+.contact a i:hover{
+  color: brown;
+}
